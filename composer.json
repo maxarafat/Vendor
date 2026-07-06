@@ -1,0 +1,31 @@
+{
+  "name": "vmp/vendor-marketplace",
+  "description": "Vendor Marketplace WordPress plugin (modern structure)",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=8.1"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5",
+    "mockery/mockery": "^1.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "VMP\\": "app/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "VMP\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit --testdox",
+    "test-coverage": "phpunit --coverage-text"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true
+  }
+}
